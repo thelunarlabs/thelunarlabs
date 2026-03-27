@@ -17,4 +17,4 @@ Here are some ideas to get you started:
 
 check out our projects 
 
-- [Seal SEO](sealseo.com)
+- [Seal SEO](https://sealseo.com)
